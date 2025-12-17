@@ -5,8 +5,7 @@ Demonstrates simultaneous signal generation and oscilloscope operation.
 
 import numpy as np
 import matplotlib.pyplot as plt
-from redpitaya_control import RedPitayaControl
-from config import RedPitayaConfig
+from redpitaya_control import RedPitayaControl, RedPitayaConfig
 
 
 def main():

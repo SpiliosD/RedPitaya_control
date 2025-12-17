@@ -5,12 +5,12 @@ Provides high-level interface for simultaneous signal generation and oscilloscop
 
 import numpy as np
 from typing import Optional, Tuple, Dict
-from redpitaya_connection import RedPitayaConnection
-from signal_generator import SignalGenerator
-from oscilloscope import Oscilloscope
-from synchronization import Synchronizer
-from data_acquisition import DataAcquisition
-from config import RedPitayaConfig
+from .redpitaya_connection import RedPitayaConnection
+from .signal_generator import SignalGenerator
+from .oscilloscope import Oscilloscope
+from .synchronization import Synchronizer
+from .data_acquisition import DataAcquisition
+from .config import RedPitayaConfig
 
 
 class RedPitayaControl:

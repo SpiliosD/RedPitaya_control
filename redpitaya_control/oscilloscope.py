@@ -6,8 +6,8 @@ Handles configuration and data acquisition from input channels.
 import time
 import numpy as np
 from typing import Tuple, Optional
-from redpitaya_connection import RedPitayaConnection
-from config import RedPitayaConfig
+from .redpitaya_connection import RedPitayaConnection
+from .config import RedPitayaConfig
 
 
 class Oscilloscope:

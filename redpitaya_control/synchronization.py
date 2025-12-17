@@ -5,10 +5,10 @@ Ensures proper timing and triggering between generation and acquisition.
 
 import time
 from typing import Optional
-from redpitaya_connection import RedPitayaConnection
-from signal_generator import SignalGenerator
-from oscilloscope import Oscilloscope
-from config import RedPitayaConfig
+from .redpitaya_connection import RedPitayaConnection
+from .signal_generator import SignalGenerator
+from .oscilloscope import Oscilloscope
+from .config import RedPitayaConfig
 
 
 class Synchronizer:
@@ -56,7 +56,7 @@ class Synchronizer:
             Tuple of (time_axis, fast_input1_data, fast_input2_data, slow_input_data)
         """
         # Ensure generator is running
-        if not self.config.generator_enabled:
+        if self.config.generator_enabled:
             self.generator.start()
         
         # Start acquisition

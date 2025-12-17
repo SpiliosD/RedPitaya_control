@@ -2,8 +2,7 @@
 Example usage script demonstrating various Red Pitaya control scenarios.
 """
 
-from redpitaya_control import RedPitayaControl
-from config import RedPitayaConfig
+from redpitaya_control import RedPitayaControl, RedPitayaConfig
 import numpy as np
 import matplotlib.pyplot as plt
 

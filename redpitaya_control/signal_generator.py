@@ -5,8 +5,8 @@ Handles configuration and control of signal generation.
 
 import time
 from typing import Optional
-from redpitaya_connection import RedPitayaConnection
-from config import RedPitayaConfig
+from .redpitaya_connection import RedPitayaConnection
+from .config import RedPitayaConfig
 
 
 class SignalGenerator:

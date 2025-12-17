@@ -29,7 +29,7 @@ pip install -r requirements.txt
 
 Before using the system, update the Red Pitaya IP address in the configuration:
 
-1. Edit `main.py` and change the `ip_address` in the `RedPitayaConfig`:
+1. Edit `examples/main.py` and change the `ip_address` in the `RedPitayaConfig`:
 ```python
 config = RedPitayaConfig(
     ip_address="192.168.1.100",  # Change to your Red Pitaya IP
@@ -39,7 +39,7 @@ config = RedPitayaConfig(
 
 2. Or create a configuration file:
 ```python
-from config import RedPitayaConfig
+from redpitaya_control import RedPitayaConfig
 
 config = RedPitayaConfig(
     ip_address="YOUR_RED_PITAYA_IP",
@@ -55,9 +55,9 @@ config.save_to_file("my_config.json")
 
 ### Basic Usage
 
-Run the main script:
+Run the main example script:
 ```bash
-python main.py
+python examples/main.py
 ```
 
 This will:
@@ -70,8 +70,7 @@ This will:
 ### Programmatic Usage
 
 ```python
-from redpitaya_control import RedPitayaControl
-from config import RedPitayaConfig
+from redpitaya_control import RedPitayaControl, RedPitayaConfig
 
 # Create configuration
 config = RedPitayaConfig(
@@ -102,16 +101,22 @@ with RedPitayaControl(config) as rp:
 
 ```
 RedPitaya_control/
-├── config.py                 # Configuration management
-├── redpitaya_connection.py   # Low-level SCPI communication
-├── signal_generator.py        # Signal generator control
-├── oscilloscope.py           # Oscilloscope control
-├── synchronization.py        # Synchronization management
-├── data_acquisition.py       # Data storage and analysis
-├── redpitaya_control.py      # Main control interface
-├── main.py                   # Example usage script
-├── requirements.txt          # Python dependencies
-└── README.md                 # This file
+├── redpitaya_control/        # Main package
+│   ├── __init__.py           # Package initialization
+│   ├── config.py             # Configuration management
+│   ├── redpitaya_connection.py # Low-level SCPI communication
+│   ├── signal_generator.py   # Signal generator control
+│   ├── oscilloscope.py       # Oscilloscope control
+│   ├── synchronization.py    # Synchronization management
+│   ├── data_acquisition.py   # Data storage and analysis
+│   └── redpitaya_control.py  # Main control interface
+├── examples/                 # Example scripts
+│   ├── main.py              # Main example script
+│   └── example_usage.py     # Additional usage examples
+├── data/                     # Data directory (created at runtime)
+├── requirements.txt         # Python dependencies
+├── README.md                # This file
+└── .gitignore              # Git ignore file
 ```
 
 ## Module Descriptions
